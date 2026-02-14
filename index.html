@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Gamer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 Tienda Gamer</h1>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<main class="container">
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Juego 1">
+        <h3>Cyber Adventure</h3>
+        <p>$59 USD</p>
+        <button onclick="agregarCarrito('Cyber Adventure', 59)">Agregar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Juego 2">
+        <h3>Battle Arena</h3>
+        <p>$49 USD</p>
+        <button onclick="agregarCarrito('Battle Arena', 49)">Agregar</button>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Juego 3">
+        <h3>Fantasy World</h3>
+        <p>$39 USD</p>
+        <button onclick="agregarCarrito('Fantasy World', 39)">Agregar</button>
+    </div>
+
+</main>
+
+<aside class="cart">
+    <h2>🛒 Carrito</h2>
+    <div id="cartItems"></div>
+    <hr>
+    <p><strong>Total: $<span id="total">0</span> USD</strong></p>
+</aside>
+
+<footer>
+    © 2026 Tienda Gamer
+</footer>
+
+<script src="scripts/app.js"></script>
+</body>
+</html>
